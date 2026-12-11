@@ -3,7 +3,8 @@
 
 # Friday Night Funkin' - Codename Engine CE
 PS: This is a project that i'm doing on my own time, feel free to make pull requests and I will get to them when I can.  
-This is just a conjunction of ideas from the pull requests of the main engine.
+This is just a conjunction of ideas from the pull requests of the main engine.  
+Do not expect this to work completely, bugs will need to be fixed.
 
 ![Animated-Banner](https://github.com/user-attachments/assets/5830221d-d954-4be3-afe8-caae364a5881)
 
